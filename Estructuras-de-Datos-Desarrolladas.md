@@ -1,5 +1,5 @@
 # Vectores
-La mayoría de datos se manejaron por medio de vectores o matrices.  
+Para el algoritmo genético y el análisis de datos, la mayoría de datos se manejaron por medio de vectores o matrices.  
 ## Search Space
 Corresponde al conjunto de individuos de población de cada generación. Tiene el tamaño fijo de 100 individuos. Se crea de manera aleatoria para la generación inicial, y después de eso se utilizan padres e hijos de generaciones pasadas para mantener el tamaño de la población constante. 
 ![searshspace](https://github.com/cuadriante/datosII_proyectoII_image_recovery/blob/master/Wiki/searchSpace.png)
