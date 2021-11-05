@@ -1,1 +1,1 @@
-Link a la página en Lucid Chart
+[Diagrama de Clases](https://lucid.app/lucidchart/a83d3902-2cfc-4911-a375-a417be2efa7a/edit?beaconFlowId=F0A762A378CF71A5&invitationId=inv_a8f691cb-a8ba-4746-8a3e-b2cf1ba901da&page=0_0#)
